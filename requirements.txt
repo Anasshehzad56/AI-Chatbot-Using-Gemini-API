@@ -1,0 +1,1 @@
+google-generativeai → Python Library (Google Generative AI / Gemini API Library)
